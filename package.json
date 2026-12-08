@@ -45,6 +45,9 @@
   },
   "overrides": {
     "decode-uri-component": "0.5.1",
-    "form-data": "4.0.6"
+    "form-data": "4.0.6",
+    "protobufjs-cli": {
+      "glob": "14.0.6"
+    }
   }
 }
